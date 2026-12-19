@@ -1,3 +1,4 @@
+>>>>>>> ...
 Product Listing Application
 
 1. Project Overview
@@ -109,3 +110,6 @@ AI tools were used for learning, understanding code, debugging and improving the
 12. Project Status
 
 The main product listing features and API endpoints have been implemented. Automated testing and deployment are not included.
+=======
+# mini-product-listing
+>>>>>>> 39ab3981b8f9071ef16d14f63970e80c4aedf70b
