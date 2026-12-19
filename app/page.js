@@ -156,14 +156,14 @@ export default function Home() {
         Product Listing
       </h1>
 
-      {/* SUCCESS MESSAGE */}
+      
       {message && (
         <p className="mb-4 text-green-400">
           {message}
         </p>
       )}
 
-      {/* ADD PRODUCT FORM */}
+      
       <div className="mb-8 rounded-lg border border-gray-600 p-5">
 
         <h2 className="mb-4 text-xl font-bold">
@@ -210,7 +210,7 @@ export default function Home() {
         </form>
       </div>
 
-      {/* SEARCH */}
+      
       <input
         type="text"
         placeholder="Search Product..."
@@ -219,7 +219,7 @@ export default function Home() {
         className="mb-5 w-full rounded border border-gray-500 bg-gray-800 p-3 md:w-1/2"
       />
 
-      {/* CATEGORY FILTER */}
+      
       <select
         value={selectedCategory}
         onChange={(e) => setSelectedCategory(e.target.value)}
@@ -232,7 +232,7 @@ export default function Home() {
         ))}
       </select>
 
-      {/* LOADING AND ERROR */}
+      
       {loading ? (
         <p>Loading...</p>
       ) : error ? (
@@ -241,7 +241,7 @@ export default function Home() {
         <p>No products found.</p>
       ) : (
 
-        /* PRODUCT LIST */
+        
         <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
 
           {filteredProducts.map((product) => (
@@ -260,7 +260,7 @@ export default function Home() {
                 Price: ₹{product.price}
               </p>
 
-              {/* EDIT BUTTON */}
+              
               <button
                 onClick={() => editProduct(product)}
                 className="mr-3 rounded bg-blue-600 px-5 py-2 hover:bg-blue-700"
@@ -268,7 +268,7 @@ export default function Home() {
                 Edit
               </button>
 
-              {/* DELETE BUTTON */}
+              
               <button
                 onClick={() => deleteProduct(product.id)}
                 className="rounded bg-red-600 px-5 py-2 hover:bg-red-700"
